@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Employee Management System (Admin CRUD + Auth)
 
 A full-stack web app where authenticated admins can Create, Read, Update, and
@@ -131,3 +132,7 @@ can't be used to inject scripts into your own dashboard.
 - Add an audit log table tracking which admin changed which record and when.
 - Add a "Departments" management screen (currently departments are
   read-only via the seed data).
+=======
+# PRODIGY_FS_02
+Task 2 - Employee Management System with CRUD Operations 
+>>>>>>> ad71b6a999bef00ba1c2b9374898d7d949ffcc68
